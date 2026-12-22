@@ -1,5 +1,7 @@
 # Proofplay · Verify before closing
 
+For competing audio, interrupted input, save recovery or comparing scripted players, start with [gameplay](gameplay.md). Use this checklist only if further verification is needed.
+
 Assign a stable ID to each requirement. Write an observable precondition, action and expected state before editing. For an existing bug run the failing path on an isolated fixture. If reproduction is unavailable, say why. Preserve player data and use test doubles for purchases.
 
 1. Record commit or build, device, seed, initial save, network conditions and required tools.

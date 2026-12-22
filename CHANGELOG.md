@@ -1,5 +1,11 @@
 # Release notes
 
+## 3.1.0
+
+- Added symptom-based discovery and prioritised gameplay diagnosis across review, planning and implementation.
+- Added a fallback from general verification and narrowed guide loading for short questions.
+- Refreshed validation and separated activation checks from answer quality. Benchmark prompts and rubrics remain unchanged.
+
 ## 3.0.0
 
 - Gameplay changes start with baseline diagnosis, thematic alternatives and interruption tests.

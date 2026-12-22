@@ -4,9 +4,13 @@
 
 Playthesis is a portable agent skill for game developers. Start with a player problem, a build or a research question. The agent selects a focused workflow, asks about decisions that would change the work and identifies the evidence needed to verify a fix.
 
-**Version 3.0.0** · One skill entry point · Five bundled specialist workflows · Optional local tools
+**Version 3.1.0** · One skill entry point · Five bundled specialist workflows · Optional local tools
 
-## What changes in 3.0
+## What changes in 3.1
+
+Short bug reports and test-plan requests now have explicit routes. Audio interference and bot comparisons go directly to [gameplay](guides/gameplay.md), even without a project checkout. Automatic selection depends on the host. See [validation and limitations](bench/VALIDATION.md).
+
+## Gameplay workflow
 
 Ask the agent to “improve the first session without breaking existing progress”. It traces the current loop, compares mechanics that fit the world and checks how the chosen change handles interruption, retries and returning players. [See the gameplay workflow](guides/gameplay.md).
 

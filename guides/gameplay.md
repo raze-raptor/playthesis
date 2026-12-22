@@ -18,6 +18,8 @@ Write one story with a visible consequence. What changes on attempt five? What u
 
 ## Exercise the intersections
 
+For missed beats, compare solo and crowded play with the same cue schedule. Capture local and remote listener output separately. End one attempt early and verify each listener’s prior settings.
+
 Run applicable paths against production handlers with controlled dependencies. Keep assertions independent of implementation. A fake service may change delivery order or fail. It must never implement the game rule being tested.
 
 | Trigger | Inject during real action | Required observation |
