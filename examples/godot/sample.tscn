@@ -1,0 +1,6 @@
+[gd_scene format=3]
+
+[node name="Test" type="Node2D"]
+
+[node name="Door" type="Node2D" parent="."]
+position = Vector2(120, 80)

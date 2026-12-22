@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="320" viewBox="0 0 900 320">
+<rect width="900" height="320" rx="22" fill="#102b30"/>
+<g font-family="DejaVu Sans, sans-serif" text-anchor="middle" font-weight="bold">
+<g transform="translate(25 0)" fill="#ffffff">
+<text x="205" y="40" fill="#a7ead0" font-size="17" letter-spacing="3">BEFORE</text>
+<rect y="60" width="410" height="232" rx="20" fill="#282644"/>
+<path d="M86 90C60 90 40 141 40 158C40 211 132 211 132 158C132 141 112 90 86 90Z" fill="#ffcd74" stroke="#b46b36" stroke-width="4"/>
+<g fill="#12624b"><circle cx="78" cy="119" r="10"/><circle cx="105" cy="154" r="14"/><circle cx="65" cy="165" r="8"/></g>
+<text x="268" y="140" font-size="30">Fern Egg</text><text x="268" y="174" font-size="20">120 coins</text>
+<rect x="24" y="216" width="145" height="54" rx="14" fill="#9234ef" stroke="#9234ef" stroke-width="2"/>
+<rect x="185" y="216" width="200" height="54" rx="14" fill="none" stroke="#a4a1bc" stroke-width="2"/>
+<text x="96" y="251" font-size="22">Back</text><text x="285" y="251" font-size="22" fill="white">Buy</text></g><g transform="translate(465 0)" fill="#193c34">
+<text x="205" y="40" fill="#a7ead0" font-size="17" letter-spacing="3">AFTER</text>
+<rect y="60" width="410" height="232" rx="20" fill="#fff2cf"/>
+<path d="M86 90C60 90 40 141 40 158C40 211 132 211 132 158C132 141 112 90 86 90Z" fill="#ffcd74" stroke="#b46b36" stroke-width="4"/>
+<g fill="#12624b"><circle cx="78" cy="119" r="10"/><circle cx="105" cy="154" r="14"/><circle cx="65" cy="165" r="8"/></g>
+<text x="268" y="140" font-size="30">Fern Egg</text><text x="268" y="174" font-size="20">120 coins</text>
+<rect x="24" y="216" width="145" height="54" rx="14" fill="none" stroke="#466958" stroke-width="2"/>
+<rect x="185" y="216" width="200" height="54" rx="14" fill="#12624b" stroke="#12624b" stroke-width="2"/>
+<text x="96" y="251" font-size="22">Back</text><text x="285" y="251" font-size="22" fill="white">Buy</text></g>
+</g></svg>

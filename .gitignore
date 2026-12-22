@@ -1,0 +1,8 @@
+.playthesis/
+__pycache__/
+*.py[cod]
+.godot/
+capture/
+listening-test/
+results.csv
+.env

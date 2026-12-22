@@ -1,0 +1,27 @@
+name: Verify release
+on: [push, pull_request, workflow_dispatch]
+permissions:
+  contents: read
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    timeout-minutes: 12
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: python -m pip install Pillow playwright
+      - run: python -m unittest discover -s tests -v
+      - run: node tests/web.mjs
+      - run: python -m playwright install --with-deps chromium
+      - name: Test gate interaction
+        run: |
+          python -m http.server 8765 --bind 127.0.0.1 &
+          pid=$!
+          trap 'kill "$pid"' EXIT
+          curl --retry 5 --retry-connrefused --retry-delay 1 -fsS http://127.0.0.1:8765/examples/web.html >/dev/null
+          python integrations/web/playtest.py http://127.0.0.1:8765/examples/web.html capture examples/steps.json
+          python scripts/inspect_game.py frames capture/frames.json --budget 16.67

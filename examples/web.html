@@ -1,0 +1,16 @@
+<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="icon" href="data:,"><title>Playthesis · Gate test</title>
+<style>body{margin:10vw;background:#102139;color:#f6f5ec;font:22px system-ui}button{background:#aaffc9;border:none;border-radius:12px;padding:16px 28px;font:inherit;color:#132939}p{color:#b9cde8}</style>
+<h1>Observatory gate</h1><p id="state" role="status">Gate closed</p><button>Use key</button>
+<script type="module">
+import * as tools from '../integrations/web/inspect.mjs'
+window.playthesisTools=tools
+// A tiny scene-shaped fixture. No Three.js dependency.
+const gate={type:"Mesh",name:"Gate",visible:true,children:[]}
+window.playthesisScene={type:"Scene",children:[gate]}
+document.querySelector('button').onclick=e=>{
+  gate.visible=false
+  document.querySelector('#state').textContent='Gate open'
+  e.target.disabled=true
+}
+</script></html>

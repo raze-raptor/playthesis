@@ -1,0 +1,1 @@
+[{"selector":"#state","text":"Gate closed"},{"selector":"button","click":true},{"selector":"#state","text":"Gate open"}]

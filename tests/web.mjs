@@ -1,0 +1,10 @@
+import {inventory,frameTimes} from '../integrations/web/inspect.mjs';
+import assert from 'node:assert/strict';
+const root={type:'Scene', children:[{name:'Panel',visible:true,type:'Mesh'}]};
+assert.equal(inventory(root)[1].id,'root/Panel#0');
+globalThis.document={hidden:false};
+let t=0;
+globalThis.requestAnimationFrame=cb=>cb(t+=16);
+assert.deepEqual(await frameTimes(2),[16,16]);
+await assert.rejects(frameTimes(0));
+console.log('Web adapter fixture passed');
