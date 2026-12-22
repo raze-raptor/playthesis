@@ -1,6 +1,6 @@
-![Playthesis — Game design, playtesting and release tools for AI agents](assets/header.svg)
+![Playthesis — Game design, playtesting and release tools for AI agents](assets/header.png)
 
-[Install](#install) · [20-second demo](assets/demo.mp4) · [Engine adapters](integrations/README.md) · [Benchmark kit](bench/README.md) · [Release notes](CHANGELOG.md)
+[Install](#install) · [20-second demo](assets/demo.mp4) · [Engine adapters](integrations/README.md) · [Benchmark kit](bench/README.md) · [Release notes](CHANGELOG.md) · [Brand assets](BRAND.md)
 
 Playthesis is a portable agent skill for game developers. Start with a player problem, a build or a research question. The agent selects a focused workflow, asks about decisions that would change the work and identifies the evidence needed to verify a fix.
 
