@@ -1,5 +1,12 @@
 # Release notes
 
+## 3.0.0
+
+- Gameplay changes start with baseline diagnosis, thematic alternatives and interruption tests.
+- Added player scenarios, failure injection, matched performance checks and a final challenge pass.
+- Added an offline event checker and a separate regression benchmark. Original calibration cases remain available.
+- Focused tasks read only applicable sections. Existing installations can be moved aside before reinstalling.
+
 ## 2.0.0
 
 - One shorter entry point routes focused work into specialist guides. Full reviews share one evidence record.

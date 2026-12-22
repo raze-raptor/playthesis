@@ -4,7 +4,13 @@
 
 Playthesis is a portable agent skill for game developers. Start with a player problem, a build or a research question. The agent selects a focused workflow, asks about decisions that would change the work and identifies the evidence needed to verify a fix.
 
-**Version 2.0.0** · One skill entry point · Five bundled specialist workflows · Optional local tools
+**Version 3.0.0** · One skill entry point · Five bundled specialist workflows · Optional local tools
+
+## What changes in 3.0
+
+Ask the agent to “improve the first session without breaking existing progress”. It traces the current loop, compares mechanics that fit the world and checks how the chosen change handles interruption, retries and returning players. [See the gameplay workflow](guides/gameplay.md).
+
+[Run the regression suite](bench/README.md) or [download the 2.0 baseline](https://github.com/raze-raptor/playthesis/archive/ce23d49284592e3a34aa88741aea2b14e4efe54a.zip). The new workflow has no measured advantage yet.
 
 ## Install
 

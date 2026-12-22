@@ -1,0 +1,10 @@
+{"event":"loaded","revision":4}
+{"event":"start","id":"a"}
+{"event":"refresh","active":["a"]}
+{"event":"accepted","id":"a"}
+{"event":"applied","id":"a"}
+{"event":"saved","revision":5}
+{"event":"load_failed"}
+{"event":"loaded","revision":5}
+{"event":"start","id":"b"}
+{"event":"cancelled","id":"b"}

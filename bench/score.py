@@ -2,19 +2,20 @@
 import argparse,csv,json,math,statistics
 from pathlib import Path
 CASES=json.loads(Path(__file__).with_name('cases.json').read_text(encoding='utf8'))
+REGRESSIONS=json.loads(Path(__file__).with_name('regressions.json').read_text(encoding='utf8'))
 FIELDS=['id','run','arm','model','evidence','checks','tokens','seconds','defects','completed']
-def prepare(path,n):
+def prepare(path,n,cases=CASES):
     if n<1: raise ValueError('Need at least one repetition')
     with path.open('x',newline='',encoding='utf8') as f:
         w=csv.DictWriter(f,fieldnames=FIELDS)
         w.writeheader()
-        for c in CASES:
+        for c in cases:
             for i in range(1,n+1):
                 for arm in ('baseline','skill'):
                     w.writerow(dict(id=c['id'],run=i,arm=arm))
-def score(path):
+def score(path,cases=CASES):
     arms=['baseline','skill']
-    ids={c['id'] for c in CASES}
+    ids={c['id'] for c in cases}
     runs=set()
     data={}
     with path.open(encoding='utf-8-sig',newline='') as f:
@@ -41,14 +42,18 @@ def score(path):
                          [round(statistics.mean(col),4) for col in zip(*values)]))
     result['change_in_percentage_points_by_case']={c:statistics.mean(
         data[c,i,'skill'][1][0]-data[c,i,'baseline'][1][0] for i in runs) for c in sorted(ids)}
+    base=result['baseline']['tokens']
+    result['token_overhead_pct']=round(100*(result['skill']['tokens']/base-1),3) if base else None
     return result
 if __name__=='__main__':
     p=argparse.ArgumentParser(description=__doc__)
     p.add_argument('action',choices=['prepare','score'])
     p.add_argument('path',type=Path)
     p.add_argument('--runs',type=int,default=3)
+    p.add_argument('--suite',choices=['original','regression'],default='original')
     a=p.parse_args()
+    cases=REGRESSIONS if a.suite=='regression' else CASES
     try:
-        if a.action=='prepare':prepare(a.path,a.runs)
-        else:print(json.dumps(score(a.path),indent=2))
+        if a.action=='prepare':prepare(a.path,a.runs,cases)
+        else:print(json.dumps(score(a.path,cases),indent=2))
     except (ValueError,KeyError,OSError,AttributeError,TypeError) as e:p.error(str(e))
